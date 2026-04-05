@@ -1,0 +1,10 @@
+[package]
+name = "ref_or_box"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+box = []
+default = ["box"]
+
+[dependencies]
