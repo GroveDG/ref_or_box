@@ -1,5 +1,7 @@
 [package]
 name = "ref_or_box"
+description = "Utility enum containing either a static ref or box."
+license = "CC-PDM-1.0"
 version = "0.1.0"
 edition = "2024"
 
